@@ -1,6 +1,6 @@
 # Ипотечный калькулятор с дашбордом
 
-**Демо:** 👉 **[mortgage-calculator.streamlit.app](https://mortgage-calculator.streamlit.app)** *(Streamlit Community Cloud)*
+**Демо:** 👉 **[mortgage-calculator-adwcz8pmg9nzz7jcrqtwuq.streamlit.app](https://mortgage-calculator-adwcz8pmg9nzz7jcrqtwuq.streamlit.app)** *(Streamlit Community Cloud)*
 
 Веб-сервис на **Python + Streamlit** для расчёта ипотеки с интерактивным дашбордом: итоговые показатели, оценка долговой нагрузки, график платежей и четыре интерактивных графика Plotly.
 

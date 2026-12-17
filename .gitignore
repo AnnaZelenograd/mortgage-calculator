@@ -1,0 +1,69 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Logs and databases
+logs/
+*.log
+*.log.*
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment variables and possible secrets
+.env
+.env.*
+*.env
+*.env.*
+.secrets
+secrets.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.der
+id_rsa*
+id_ed25519*
+.aws/
+.ssh/
+
+# Local editor / OS settings
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit / local runtime files
+.streamlit/secrets.toml
+.streamlit/secrets.*
+.streamlit/config.local.toml
+.streamlit/runtime/
